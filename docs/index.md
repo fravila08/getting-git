@@ -9,5 +9,6 @@ For full documentation visit [mkdocs.org](https://www.mkdocs.org).
 - `git init`: Initiate a .git repository to "track" all changes within our project
 - `git add <arg>`: Moves file/files from untracked to stages
 - `git commit -m ''`: Generates a saved state of the project with a descriptive message
-- `git remote -v`:
-- `git remote add origin <url>`:
+- `git push origin <branch>`: copy and paste the current branch to github repo
+- `git remote -v`: describe our remote connection (a github repository)
+- `git remote add origin <url>`: connect the remote connection to github repo
